@@ -40,7 +40,7 @@ export class AuthorizeActionProvider implements Provider<AuthorizeFn> {
       try {
         await this.requestContext.get(CoreBindings.CONTROLLER_METHOD_NAME);
         return false;
-      } catch (error) {
+      } catch {
         throw new HttpErrors.NotFound('API not found !');
       }
       // sonarignore:end

@@ -12,7 +12,7 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "engines": {
-    "node": "22 || 24"
+    "node": "22 || 24 || 26"
   },
   "scripts": {
     "build": "npm run clean && lb-tsc",
@@ -56,11 +56,11 @@
     "@commitlint/cli": "^17.7.1",
     "@commitlint/config-conventional": "^17.7.0",
     "@loopback/boot": "^8.0.12",
-    "@loopback/build": "^12.0.11",
+    "@loopback/build": "^13.0.1",
     "@loopback/context": "^8.0.11",
-    "@loopback/eslint-config": "^16.0.1",
+    "@loopback/eslint-config": "^17.0.0",
     "@loopback/rest": "^15.0.12",
-    "@loopback/testlab": "^8.0.11",
+    "@loopback/testlab": "^9.0.1",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/commit-analyzer": "^13.0.1",
     "@semantic-release/git": "^10.0.1",
@@ -68,7 +68,10 @@
     "@semantic-release/npm": "^13.1.5",
     "@semantic-release/release-notes-generator": "^14.1.0",
     "@types/lodash": "^4.17.24",
-    "@types/node": "^18.11.9",
+    "@types/node": "^22.19.0",
+    "@typescript-eslint/eslint-plugin": "~8.72.2",
+    "@typescript-eslint/parser": "~8.72.2",
+    "@typescript/native": "npm:typescript@~7.0.2",
     "commitizen": "^4.3.1",
     "cz-conventional-changelog": "^3.3.0",
     "cz-customizable": "^6.3.0",
@@ -80,7 +83,7 @@
     "jsdom": "^21.1.2",
     "semantic-release": "^25.0.3",
     "simple-git": "^3.33.0",
-    "typescript": "~5.5.4"
+    "typescript": "npm:@typescript/typescript6@~6.0.2"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
