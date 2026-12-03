@@ -6,3 +6,4 @@ api-docs/
 commitlint.config.js
 .nyc_output
 .eslintrc.js
+src/release_notes/
