@@ -1,3 +1,96 @@
+## Release [v10.0.0](https://github.com/sourcefuse/loopback4-authorization/compare/v9.0.1..v10.0.0) December 14, 2026
+Welcome to the December 14, 2026 release of loopback4-authorization. There are many updates in this version that we hope you will like, the key highlights include:
+
+  - [](https://github.com/sourcefuse/loopback4-authorization/issues/) :- [chore(deps): compile with typescript 7 and support node 26 ](https://github.com/sourcefuse/loopback4-authorization/commit/c9fb7e2a807726bafd688f0ec83bb0dd33b5f6d8) was commited on December 3, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - move dev tooling to @loopback/build 13, eslint-config 17, testlab 9,
+      
+      - @types/node 22 and typescript-eslint ~8.72.2. lb-tsc compiles with typescript 7
+      
+      - (@typescript/native) and typescript is aliased to the typescript 6 api for
+      
+      - eslint.
+      
+      - add node 26 to engines and the ci matrix. runtime stays on loopback 7.
+      
+      - drop the unused catch binding in the authorization action provider and add
+      
+      - src/release_notes/ to .eslintignore, since typescript-eslint 8 fails to parse
+      
+      - js files outside the ts project. no behaviour change.
+      
+      - GH-171
+      
+      - BREAKING CHANGE: yes
+      
+  
+  - [](https://github.com/sourcefuse/loopback4-authorization/issues/Refs 169) :- [fix(deps): pin minimatch, csv-parse and hyperid and refresh the lockfile ](https://github.com/sourcefuse/loopback4-authorization/commit/907ddc8344c28bafea5ab991bb9ac68d32b78413) was commited on November 19, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - * fix(deps): pin minimatch, csv-parse and hyperid and refresh the lockfile
+      
+      - Clears the Vantage trivy findings for brace-expansion, csv-parse, minimatch and
+      
+      - uuid.
+      
+      - - brace-expansion 5.0.9 -&gt; 5.0.13 and a lockfile refresh with npm audit fix
+      
+      - - casbin takes csv-parse ^7.0.2 and minimatch ^11.0.1
+      
+      - - @loopback/boot and @loopback/build take minimatch ^11.0.1
+      
+      - - hyperid ^4.0.0 (uses uuid 14), which clears uuid 8.3.2
+      
+      - Closes GH-169
+      
+      - * fix(deps): replace scoped overrides with version-selector overrides
+      
+      - The scoped minimatch overrides from the previous commit leaked through the
+      
+      - top-level hoist: eslint, mocha and typescript-estree were left on minimatch 11
+      
+      - instead of the ^3 and ^9 they ask for.
+      
+      - - hyperid@&lt;4, csv-parse@&lt;7, minimatch@&gt;=10 &lt;12 and uuid@&lt;11 selector keys
+      
+      - replace the scoped entries
+      
+      - - the keys match only vulnerable requested ranges, so other minimatch users are
+      
+      - untouched
+      
+      - - the minimatch key is spelled &gt;=10 &lt;12 because ^10 does not resolve on npm 10
+      
+      - - eslint and the others are back on minimatch 3.1.5 or 9.0.9; npm ls is clean
+      
+      - on npm 10 and 11
+      
+      - Refs GH-169
+      
+  
+  - [](https://github.com/sourcefuse/loopback4-authorization/issues/167) :- [fix(ci-cd): bump github actions to node 24 runtimes ](https://github.com/sourcefuse/loopback4-authorization/commit/1fa93244f0af56966b98382d1939ce449cd1cb94) was commited on August 19, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - Clears the Node runtime deprecation annotations on GitHub Actions runs by 
+      
+      - moving every first-party action to a major that declares using: node24.
+      
+      - - bump actions/checkout from v3 to v5 in main, release, sync-docs and trivy
+      
+      - - bump actions/setup-node from v3 to v5 in main
+      
+      - - bump actions/setup-node from v4 to v5 in release
+      
+      - - set release workflow node-version from &#39;22&#39; to &#39;24&#39;
+      
+      - - leave the CI matrix at [22, 24] to keep supported-version coverage
+      
+      - - leave SHA-pinned aquasecurity/trivy-action unchanged
+      
+      - GH-167
+      
+  
+Clink on the above links to understand the changes in detail.
+  ___
+
 ## Release [v9.0.1](https://github.com/sourcefuse/loopback4-authorization/compare/v9.0.0..v9.0.1) August 11, 2026
 Welcome to the August 11, 2026 release of loopback4-authorization. There are many updates in this version that we hope you will like, the key highlights include:
 
