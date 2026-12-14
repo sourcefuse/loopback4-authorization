@@ -1,7 +1,7 @@
 {
   "name": "loopback4-authorization",
   "version": "9.0.1",
-  "description": "ARC authorization extension for loopback-next applications.",
+  "description": "ARC authorization extension for loopback-next applications. ",
   "keywords": [
     "loopback-extension",
     "loopback",
