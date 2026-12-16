@@ -47,7 +47,7 @@
     "!*/__tests__"
   ],
   "dependencies": {
-    "@loopback/core": "^7.0.11",
+    "@loopback/core": "^8.0.0",
     "casbin": "^5.49.0",
     "casbin-pg-adapter": "^1.4.0",
     "lodash": "^4.18.1"
@@ -55,11 +55,11 @@
   "devDependencies": {
     "@commitlint/cli": "^17.7.1",
     "@commitlint/config-conventional": "^17.7.0",
-    "@loopback/boot": "^8.0.12",
+    "@loopback/boot": "^9.0.0",
     "@loopback/build": "^13.0.1",
-    "@loopback/context": "^8.0.11",
+    "@loopback/context": "^9.0.0",
     "@loopback/eslint-config": "^17.0.0",
-    "@loopback/rest": "^15.0.12",
+    "@loopback/rest": "^16.0.0",
     "@loopback/testlab": "^9.0.1",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/commit-analyzer": "^13.0.1",
@@ -89,6 +89,8 @@
     "registry": "https://registry.npmjs.org/"
   },
   "overrides": {
+    "@loopback/core": "$@loopback/core",
+    "@loopback/repository": "^9.0.0",
     "git-release-notes": {
       "ejs": "^3.1.8",
       "yargs": "^17.6.2"
