@@ -1,3 +1,26 @@
+## Release [v10.1.0](https://github.com/sourcefuse/loopback4-authorization/compare/v10.0.0..v10.1.0) December 22, 2026
+Welcome to the December 22, 2026 release of loopback4-authorization. There are many updates in this version that we hope you will like, the key highlights include:
+
+  - [](https://github.com/sourcefuse/loopback4-authorization/issues/174) :- [feat(deps): move to loopback 8 ](https://github.com/sourcefuse/loopback4-authorization/commit/257db84be41ed17c8d6120421cf7c8a9d714586e) was commited on December 21, 2026 by [Piyush Singh Gaur](mailto:piyush.singh@sourcefuse.com)
+    
+      - - bump @loopback/core to ^8.0.0 and the dev packages @loopback/boot and
+      
+      -  @loopback/context to ^9.0.0 and @loopback/rest to ^16.0.0
+      
+      - - override @loopback/core to the root copy because loopback 8 packages still
+      
+      -  peer @loopback/core ^7, and pin @loopback/repository to ^9.0.0 so the dev
+      
+      -  tree keeps one copy of it
+      
+      - - relock with npm 10; no source changes were needed
+      
+      - GH-174
+      
+  
+Clink on the above links to understand the changes in detail.
+  ___
+
 ## Release [v10.0.0](https://github.com/sourcefuse/loopback4-authorization/compare/v9.0.1..v10.0.0) December 14, 2026
 Welcome to the December 14, 2026 release of loopback4-authorization. There are many updates in this version that we hope you will like, the key highlights include:
 
